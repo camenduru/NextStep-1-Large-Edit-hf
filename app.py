@@ -1,6 +1,7 @@
 import gradio as gr
 import numpy as np
 import random
+import spaces
 from PIL import Image
 
 # import spaces #[uncomment to use ZeroGPU]
