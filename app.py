@@ -23,7 +23,7 @@ MAX_IMAGE_SIZE = 512
 DEFAULT_POSITIVE_PROMPT = None
 DEFAULT_NEGATIVE_PROMPT = "copy the original image"
 
-# @spaces.GPU #[uncomment to use ZeroGPU]
+@spaces.GPU #[uncomment to use ZeroGPU]
 def infer(
     prompt=None,
     ref=None,
