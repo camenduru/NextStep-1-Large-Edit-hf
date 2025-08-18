@@ -76,6 +76,7 @@ examples = [
     ["修改图像，让白马向镜头奔跑。", "assets/1.jpg"],
     ["Change the background to the sea view.", "assets/2.jpg"],
     ["Add a pirate hat to the dog's head. Change the background to a stormy sea with dark clouds. Include the text 'NextStep-Edit' in bold white letters at the top portion of the image.", "assets/3.jpg"],
+    ["改为吉卜力风格。", "assets/4.jpg"],
 ]
 
 css = """
