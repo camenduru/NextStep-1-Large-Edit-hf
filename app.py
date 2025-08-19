@@ -59,7 +59,7 @@ def infer(
         num_images_per_caption=2,
         positive_prompt=positive_prompt,
         negative_prompt=negative_prompt,
-        hw=(512, 512),
+        hw=(input_image.size[1], input_image.size[0]),
         cfg=text_cfg,
         cfg_img=img_cfg,
         cfg_schedule="constant",
